@@ -42,25 +42,28 @@ Parameters	Camel Casing
 	Không tạo 2 namespace cùng tên và chỉ khác nhau ở kiểu chữ viết(chữ hoa/Chữ thường), ví dụ:
 Namespace IridiumSoftware
 Namespace iridiumsoftware
-	Không nên xây dựng 1 method với các tham số có cùng tên và chỉ khác nhau kiểu chữ, ví dụ:
-void MyFunction(string a, string A)
-	Không xây dựng 1 kiểu với các tên property giống nhau và chỉ phân biệt ở kiểu chữ, ví dụ:
+	Không nên xây dựng 1 method với các tham số có cùng tên và chỉ khác nhau kiểu chữ, <br>
+ví dụ:<br>
+void MyFunction(string a, string A)<br>
+	Không xây dựng 1 kiểu với các tên property giống nhau và chỉ phân biệt ở kiểu chữ, <br>
+ví dụ:<br>
 int Color {get, set}
-int COLOR {get, set}
-	Không đặt tên các phương thức có cùng tên và chỉ khác nhau ở kiểu chữ, ví dụ:
+int COLOR {get, set}<br>
+	Không đặt tên các phương thức có cùng tên và chỉ khác nhau ở kiểu chữ, <br>
+ví dụ:
 void calculate()
-void Calculate()
-	Không dùng từ viết tắt hoặc 1 phần của các tên định danh như: GetWindow viết thành GetWin là ko hợp quy ước.
-	Ta có thể sử dụng kí tự đầu tiên của các tên có một nhóm từ để đặt tên cho nó.
+void Calculate()<br>
+	Không dùng từ viết tắt hoặc 1 phần của các tên định danh như: GetWindow viết thành GetWin là ko hợp quy ước.<br>
+	Ta có thể sử dụng kí tự đầu tiên của các tên có một nhóm từ để đặt tên cho nó.<br>
 Ví dụ: UI thay cho User Interface.
-OLAP thay cho On-Line Analytical Processing
-	Không sử dụng các từ viết tắt đã được thừa nhận từ các lĩnh vực tin học khác Ví dụ: XML, TTL, DNS, UI, IP và IO …)
-	Khi đặt tên viết tắt, bạn có thể sử dụng cách viết Pascal case hay Camel case để đặt tên, như trường hợp này bạn có thể dùng tên nào cũng được HtmlButton hoặc HTMLButton. Tuy nhiên với trường hợp tên có 2 ký tự hoặc ít hơn thì bạn nên viết như IO thay cho System.Io.
-	Không dùng từ viết tắt trong tên định danh hoặc tên tham số. Nếu bạn cần thiết phải dùng đến từ viết tắt, dùng cách viết Camel Case cho từ viết tắt có từ 2 kí tự trở lên thậm chí là nó phủ định lại chuẩn viết tắt của 1 từ.
-	Tránh sử dùng lại các từ khóa hoặc tên các class chuẩn được dùng trong .NET Framework namespaces.
-5.3. Cách tổ chức file trong 1 project:
-5.3.1 File sourcecode C#
-Giữ file nguồn/ các class không quá dài(không được vượt quá 2000 LOC (Lines of Code), phân chia code thành những đơn vị code nhỏ tạo nên các cấu trúc code sáng sủa hơn. Đặt mỗi class vào mỗi file source riêng biệt và tên file cũng là tên class(với phần đuôi mở rộng .cs)
+OLAP thay cho On-Line Analytical Processing<br>
+	Không sử dụng các từ viết tắt đã được thừa nhận từ các lĩnh vực tin học khác Ví dụ: XML, TTL, DNS, UI, IP và IO …)<br>
+	Khi đặt tên viết tắt, bạn có thể sử dụng cách viết Pascal case hay Camel case để đặt tên, như trường hợp này bạn có thể dùng tên nào cũng được HtmlButton hoặc HTMLButton. Tuy nhiên với trường hợp tên có 2 ký tự hoặc ít hơn thì bạn nên viết như IO thay cho System.Io.<br>
+	Không dùng từ viết tắt trong tên định danh hoặc tên tham số. Nếu bạn cần thiết phải dùng đến từ viết tắt, dùng cách viết Camel Case cho từ viết tắt có từ 2 kí tự trở lên thậm chí là nó phủ định lại chuẩn viết tắt của 1 từ.<br>
+	Tránh sử dùng lại các từ khóa hoặc tên các class chuẩn được dùng trong .NET Framework namespaces.<br>
+5.3. Cách tổ chức file trong 1 project:<br>
+5.3.1 File sourcecode C#<br>
+Giữ file nguồn/ các class không quá dài(không được vượt quá 2000 LOC (Lines of Code), phân chia code thành những đơn vị code nhỏ tạo nên các cấu trúc code sáng sủa hơn. Đặt mỗi class vào mỗi file source riêng biệt và tên file cũng là tên class(với phần đuôi mở rộng .cs)<br>
 Thứ tự trong file source C#:
 	các lệnh using
 	lệnh namespace
