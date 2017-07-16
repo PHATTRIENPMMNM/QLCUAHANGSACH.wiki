@@ -11,8 +11,8 @@ Ký pháp Hungarian là cách quy định đặt tên biến như sau: bắt đ�
 	* http://www.dofactory.com/reference/csharp-coding-standards
 	* http://se.inf.ethz.ch/old/teaching/ss2007/251-0290-00/project/CSharpCodingStandards.pdf
 ## 5. Các nội dung quy định:
-### 5.1. Các kiểu quy ước viết hoa:
-Có 3 quy tắc viết hoa:
+### 5.1. Các kiểu quy ước viết hoa:<br>
+Có 3 quy tắc viết hoa:<br>
 Pascal Case
 Chữ cái đầu tiên trong từ định danh và chữ cái đầu tiên của mỗi từ nối theo sau phải được viết hoa. Sử dụng Pascal Case để đặt tên cho một tên có từ 3 ký tự trở lên.
 Ví dụ: BackColor
@@ -24,7 +24,7 @@ Tất cả các ký tự trong từ định danh phải được viết hoa. S�
 Ví dụ:
 System.IO
 System.Web.IO
-Bảng tóm tắt các quy tắc:
+Bảng tóm tắt các quy tắc:<br>
 Kiểu dữ liệu	Kiểu quy ước	Chú ý
 Interface	Pascal Casing	Dùng tiền tố I
 Enum	Pascal Casing	
@@ -37,7 +37,7 @@ Property	Pascal Casing
 Protected/private Fields	Camel Casing	
 Parameters	Camel Casing	
 
-5.2. Một số lưu ý trong cách đặt tên cho các thành phần
+5.2. Một số lưu ý trong cách đặt tên cho các thành phần<br>
 	Không dùng các tên giống nhau(chỉ phân biệt kiểu chữ in hoa hay thường) Ta khó nhận ra các định danh nhất là khi trong cùng ngữ cảnh và chỉ phân biệt các định danh bằng kiểu chữ in hoa/thường.
 	Không tạo 2 namespace cùng tên và chỉ khác nhau ở kiểu chữ viết(chữ hoa/Chữ thường), ví dụ:
 Namespace IridiumSoftware
