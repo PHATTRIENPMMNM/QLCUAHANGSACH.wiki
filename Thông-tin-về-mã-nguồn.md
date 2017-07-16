@@ -16,7 +16,7 @@ Khác với truyền thống, lập trình viên thường sử dụng cặp /* 
 /**
 * Line 1
 * Line 2
-*/
+*/<br>
 Cách chú thích này tương đối rõ ràng hơn cách cũ, việc uncomment cũng đỡ tốn thời gian hơn. Tuy nhiên với C#, trong hầu hết trường hợp, bạn nên sử dụng // để chú thích. IDE Visual C# cũng hỗ trợ chức năng Comment Selection (hoặc Comment Region trong SharpDevelop) để chú thích mỗi dòng bằng cách thêm // phía trước. Với cách này, bạn có thể tùy ý bỏ hoặc comment lại một số dòng nào đó. Cũng cần chú ý, bạn không nên chú thích sát ngay sau các kí tự /, dành cho chúng một khoảng trắng trước khi bắt đầu dòng chú thích của bạn. Ví dụ thay vì viết:<br>
 //Đây là phương thức A
 Thì hãy sửa lại như sau:
